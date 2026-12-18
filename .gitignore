@@ -1,0 +1,23 @@
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Saídas geradas (o exemplo versionado fica em examples/)
+out/*
+!out/.gitkeep
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE e sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

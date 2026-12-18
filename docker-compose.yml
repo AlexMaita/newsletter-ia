@@ -1,0 +1,11 @@
+services:
+  newsletter:
+    build: .
+    container_name: newsletter-ia
+    env_file: .env
+    volumes:
+      - ./out:/app/out
+      - ./data:/app/data
+      - ./templates:/app/templates
+      - ./app:/app/app
+    command: ["python", "-m", "app.main"]

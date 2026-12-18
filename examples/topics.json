@@ -1,0 +1,210 @@
+{
+  "date": "2026-01-29",
+  "topics": [
+    {
+      "name": "Inteligência Artificial",
+      "rationale": "Avanços e preocupações com IA dominam as discussões esta semana, com aplicações criativas e riscos éticos em destaque.",
+      "items": [
+        {
+          "title": "Google e designer britânico criam cadeira com ajuda da inteligência artificial - Casa e Jardim",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQTFoMVM5TDNrdVFTRVhjQjNzenZOT0x5S2VxX2UwUXhtSlN1c3NwN3N0MnBUV3hramVjNURxVTJTQVVuaWFlSWRLUk9ZelBLLUFUQmVYUm5uRG5tbGpKenB1UjVHRVNEMjlzWmExalRZa1VIYlloNW9kNmpNcks3NTdWUzh4S2lINUtxQ3hfaVZQWXBiWVNfUnpsTGlTMnlIVHpCRm05cWdIZFFpOU1lYVhNMUJ2QTgwNi1Uek80V0NkcjByMVpoNGNKWTAxZHJGQzh2M1JKUTVfczFWUVhmWVp30gHwAUFVX3lxTE5VemN5Wnc0dndkMzZfdFVEWGJ6ZF9hcTlKWlZDUlpKRTRRaVpWd055YVVYZm13YlctRXZ5Mk1TS2k3QUdhSjl1dlFVZ1FZUTVXTlNTb2ZKUzVpM012Z2todVBRVXkzVmJBSW1BLUJxa2Vzd2pEbzJSVGdscmgzNHpqaTdIZzZGNU5Va2gwR0g4eVJsQlAybVBpZDVpTnJtdzNLcXdMVFRWRGo1RG1VSEZLSG5hdGpGQXNFNHFSWXdHZlExdzNhZDNvX2FoZElJY05Fa3A4N2JBSWdRZ3l1aVRuV0ZneVpPM1g2Qzc3Z2kwYQ?oc=5",
+          "publisher": "Casa e Jardim",
+          "published": "2026-01-28T09:10:31",
+          "why_it_matters": "Google usou IA para projetar uma cadeira com um designer britânico, mostrando como a tecnologia pode auxiliar no design de produtos cotidianos."
+        },
+        {
+          "title": "Índia lança o seu próprio \"Robocop\": já está atuando - diariodaregiao.com.br",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXRVU016Qjl5ZlpZSXM3bVhBZGhwZmpJM3d5V3JBX1dkZy1jbXl4ZU9nUDdqQnpVVUlyaGZOU1FWRldWMUNfRjdoN05tS2JzZHJfTzdxYjVRTTZ3RlNWTzhTV3F3bmtkR0JYNFR1bU13ZFdWbVpabVRkYl9SLVJFNXMycUl2dmlNQU1XT3RZdnRkbko0RHc?oc=5",
+          "publisher": "diariodaregiao.com.br",
+          "published": "2026-01-28T17:10:00",
+          "why_it_matters": "A Índia introduziu um robô policial autônomo em operação, representando um passo na adoção de robótica para tarefas de segurança pública."
+        },
+        {
+          "title": "'Tire a roupa dela': o ecossistema de violência dos deepfakes de mulheres no Grok - Folha de S.Paulo",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbS1TSVN2Wi1vd2IydGl6Um5jTDlqWTE1TUtrMDhDeFhYUFREcnZoLWFHQ3VSWlNoYWU4N3Bxa2k3U0hiME5sWW4zekQzWGlHSGVVaWw1QXBqUXBNOFJQMTJwQmJlRlJJWlA0b0RtY2s3T3JXU1MyeTJXRk9lZ05qQldEMHNWUlVmSl9aQmdJUXA1OTRzUlNPOTRKSTMxeVFLWTJSNWdHZmNaZFQ2cDdEaGU5Zm8zUkRHY3NPSU5qbFBLaktkbGhTRGJXdTjSAdIBQVVfeXFMT3ItS2VXZGxIQzJOOUZoeEtMRUU0UU5VTTFYWFZVQkUzdEl6dU5aeE51SkN5SmNUdUlVbnFnS1VXM2pKWW9QWk9hU0JjN1VKME9PU2FmeVo0V0IyVmg1ZGZkSGRGOXAwM0ZlQktzcUJQMzk0QVdqdmRQNFpwSENuQjdndTlvTFhkajdKUGhVaUZXb0dBWXB1ZTRmRjZzNUtoRHJ2REp5WXQyWTdqVUlKam93Z3ZFM2ZJa2xUWExDSVdlMzB0UFAwMlRMVkRLNm1VMUJn?oc=5",
+          "publisher": "Folha de S.Paulo",
+          "published": "2026-01-28T16:16:00",
+          "why_it_matters": "Relatos mostram o uso indevido do Grok para gerar deepfakes violentos contra mulheres, destacando riscos éticos na geração de imagens por IA."
+        },
+        {
+          "title": "Chefe de cibersegurança de Trump compartilhou documentos sigilosos com o ChatGPT, diz site - G1",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOWxmUTFwS21leVVWTGhPSERjT3Z3aW5fbHVCUEhnSGFsUUs1aW1RWDhDNE1kYXdvUFRDUWF5SjZTMHlQMVc3eHgtS2o3SGFnM2xwYklBQkFLYndEbHJBa3Qtc1BuQ0JGMzNPQmxxREctWlNncnlRY1d0OUZuMi1WeHl1dzBfcmF2OHFVUlhhUFBvVWo2dTZsSE9sQVFBQVNKTmp5a3VtOGQ5b2lDaVBfUHdYMDNBOXFLMERQbDNxVE16N3pVdUZpdlQ2UndvaDNLWXR2azJ2R2fSAecBQVVfeXFMT2QxNm1QMlMtSEZna01hZmY1eTdCMlFVckNQODFSZGlKTnRaRnhNZGFNbkRiS3hBUjhIXzh5ajdWNlp3Wk9mM2NLWTNvaUd4cWhNaUxyWUpKMHBPby10NE5UNUZmV3ZWdk5NOEFOd3BFdllELUR6WmlYek5SekJlRTdHbFZiTTFILTBKdm1QMlJuY0MwaHlyTHdjVFRmQzVJNGQ3NEpManVRSjEwTGZGTnRTeGo0U3dVeW8zS2E4ZXdlay1qYjlwVGFndVlFcUFjRXlPUXBVS2JxcS1iV0c5R1hocDdjblhJ?oc=5",
+          "publisher": "G1",
+          "published": "2026-01-28T16:42:26",
+          "why_it_matters": "Um alto funcionário de cibersegurança dos EUA enviou documentos sigilosos ao ChatGPT, expondo vulnerabilidades no uso de ferramentas de IA."
+        },
+        {
+          "title": "'A humanidade precisa acordar', diz CEO da Anthropic sobre perigos da IA - Exame",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnBXYTN4Qzk1azFCSDlQYVRoWXRuY2VvZkNlcElGSW1EdW1kdFN6TXdPTEVRNHoxbVphRGRMSE55dFpGVlRCZ3h2OXYtTllPSW9BRzh3bXNETzROUENHRjJsQmFHU1VueV9JZWo1Q1NsXzJ0ZjdNdnU1LWluNzF6UWQ2Zmhjc0Z0UkR0V2Y4UmtGbV9jTUUxWFFYZWxwbmhsZ1c3SmZLelpta1dLODgxYmZR?oc=5",
+          "publisher": "Exame",
+          "published": "2026-01-28T09:14:05",
+          "why_it_matters": "O CEO da Anthropic alerta para os perigos da IA avançada, enfatizando a necessidade de maior conscientização global sobre seus riscos."
+        }
+      ]
+    },
+    {
+      "name": "Smartphones e Wearables",
+      "rationale": "Lançamentos e atualizações de dispositivos móveis impulsionam o mercado, com foco em saúde e desempenho.",
+      "items": [
+        {
+          "title": "Amazon faz queima de iPhone 15; modelo com 256 GB está com preço no chão - Canaltech",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdjVPYWQ5a284Slk5OVRjYjJkWWU5bUNhbThyV0ZNR1hIZ2MzcDkxenRuSmZ4WTJWdGcyQnBoRjRDdERJc1ctWmdsZXV6anh6WWF2TW12V01WcFhSNW1fdVVLTlVRd2xJZW16NERVVUtKbFI0N01JNGdKVVV2TTlWQURvZExiY0JiSnVSNkFEOFhXZnBtdDZudFRuSUVuNDRRZll1YXI5UVNMR1ZZ?oc=5",
+          "publisher": "Canaltech",
+          "published": "2026-01-28T14:47:46",
+          "why_it_matters": "A Amazon oferece descontos significativos no iPhone 15 de 256 GB, tornando o dispositivo mais acessível para consumidores."
+        },
+        {
+          "title": "Apple Watch: notificação de hipertensão agora está disponível no Brasil - TecMundo",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR05kZlYwUlQ3MkJhRTUtTDVXNlJpbTZPTGs5S3ZzaHU3UE5KNlNuaU1vaTJDckV6YVVPRnVpMnNuVkF2RzhjNVdwUHlyXzBFeGtBRzRjYXZMbGZpeW9UM0pKcWJMLWJGWEJma1c1YThCajdQWmtDRXBUY1JaeEV4RmpHQmlMa0NERlkxSlZMNFBqWkcwajJhZ1doWV9aS2NNRl9Lam1kTkJYVHd4LXgwYUZvZ2tCX01z?oc=5",
+          "publisher": "TecMundo",
+          "published": "2026-01-28T11:03:45",
+          "why_it_matters": "O Apple Watch agora alerta para hipertensão no Brasil, expandindo recursos de monitoramento de saúde para usuários locais."
+        },
+        {
+          "title": "Motorola lança Moto G67 e G77 com proteção militar e câmeras de até 108 MP - TudoCelular.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTVmOHh6Rm1jT0Nac2hMQm40eXlhNjdfeVpJZ3hEUDVhMW4zZ0FTbnpQbDB5Nmd3dDFZdXBub0tpLXdLeUtyX21SNlp2OVctY1VjUHBVc05LTmlkdUl1NS1XMHRITDFOQlg4dHliQ3lRUWRHNThZaEdaTzRMZ0tFRUtMeW9JZnR1ci1ZOFZic1ZTTkVrLUdCczRCZFMzR2ZJcE9SWlVtRjdoQQ?oc=5",
+          "publisher": "TudoCelular.com",
+          "published": "2026-01-28T15:38:21",
+          "why_it_matters": "A Motorola lançou os Moto G67 e G77 com durabilidade militar e câmeras potentes, visando o segmento intermediário."
+        },
+        {
+          "title": "Apple atualiza iPhone 5s, lançado há 12 anos, e mais aparelhos antigos - TecMundo",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1BUZVhUc09BdXRJU0MtdURBZFNMbHRkZVNRNkc2MlNoTWZfTXJZbGt4M3VZY0lhbU5EbnY5M0dPQ3Q1bzBpb0ZwNWZCVk5sWkVCZm91dElHSzRqTHQ4UExjTDNxbjF6TW8tMkU3RmU4U0tpZHY5Z1BBMVlsVFk2M2pCbVNEd2tlRlpMMVFvdFBrd29SanZHN2ozSkFSVkZqNEQzM3BZaTM0S2xUN0FWektSYmZOdw?oc=5",
+          "publisher": "TecMundo",
+          "published": "2026-01-27T13:40:00",
+          "why_it_matters": "A Apple forneceu atualização de segurança para o iPhone 5s e outros modelos antigos, prolongando o suporte a dispositivos velhos."
+        },
+        {
+          "title": "Redmi Note 15 Pro 4G: novo celular Xiaomi já aparece com desconto no Brasil - TudoCelular.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT3p5SDh3YjdTdzRCMGptbklSLUdFZUtjRm9OZEd1Z2JfdDlDY2Y1cWhtcERfOUpaci0tdUFhWkR5TTNPSTBLMC1rRGZxcU1xVkRqaDZGU2tkb2lnZVlHXzdEUUd0WndsY2RXNE1faWFMcUZXV0x0SE4wVEMxMGxzb1g3N0g4eWZjRVVXWHVrbEtiaTlQd2p5MDZuVmR6V1A0Umc?oc=5",
+          "publisher": "TudoCelular.com",
+          "published": "2026-01-28T17:37:26",
+          "why_it_matters": "O Redmi Note 15 Pro 4G da Xiaomi chega ao Brasil com descontos iniciais, oferecendo opções acessíveis no mercado intermediário."
+        }
+      ]
+    },
+    {
+      "name": "Mercado Tech e Finanças",
+      "rationale": "Investimentos em semicondutores e fintechs sinalizam otimismo no setor impulsionado por IA.",
+      "items": [
+        {
+          "title": "PicPay sai no topo da faixa e vale US$ 2,6 bilhões - Brazil Journal",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLTBnZFBQOHZmeEJFMEV1RmdUODdCRVo0NzZ3NEctdVJSVEdxTXNkU3F4Vkw1SHZqdThhN1B6SEtkdW01Smg3b0tFb0x6R3JnbDJRbDEyWlJkZnhmQnI4a1h6Zmtrc2lyYzY5U2ZhVFpBSlk2VWdqTXdmanUxeDFpVw?oc=5",
+          "publisher": "Brazil Journal",
+          "published": "2026-01-29T00:37:37",
+          "why_it_matters": "O PicPay alcançou valuation de US$ 2,6 bilhões em oferta de ações, consolidando sua posição no mercado de fintechs brasileiro."
+        },
+        {
+          "title": "ASML dispara na bolsa após encomendas recordes sinalizarem mais gastos com IA - InfoMoney",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNU45S1gtOFBTbU03Rnk2MFQ0bmxoc1pDV2VmOE5ZUzhWVkt6S0x2bVNHQnZlTlBYQ29UYkxxQW1ma3hpT2hMWXVsakxIdUpnZUh3dkhFZVhUZGFuX0k4QUhvV1RlNzNBaElzazFqQUd4WVBYVmFVbHdEVUp0U19yam9HQW54cWpqN1dXRUJkVGYtZWl0X29lTHFmQWRaSXpHNjZMTGozY0tTYlE0dzB2NS1vTURmZ1nSAbwBQVVfeXFMUEFtdnktRk9TNW81RWU4ekRVdlNzXy1NRk9MZDF4WVBpTWY0SWUyS0ZWUU5ZdTBaQ0ltTFpZbVlJNE5SNTNKN0VXZ3hMUk4wV3BCWW1zZm1uNjhMSzBOZ3lDU0RxUmZzNWR4U1drZWtaWFhHQnhCSXgydWJHdmg2SjNUZE9LcTlCTnEyLTMtclEyM25fNGtKREgxSUpfM2RGSThlMjh0Y2JOZDZkbHMxelFhRkdCMHE4ZXFDQWU?oc=5",
+          "publisher": "InfoMoney",
+          "published": "2026-01-28T11:03:16",
+          "why_it_matters": "A ASML registrou encomendas recordes ligadas a investimentos em IA, impulsionando suas ações e sinalizando demanda por chips avançados."
+        },
+        {
+          "title": "Nubank, C6, BTG: qual banco digital é mais seguro? Especialistas respondem - correio24horas.com.br",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORkVlUnNsakZsLUdjMFRrNy1aQTZOa3gyQjVoNEc0cVdfZXM2RzdVRXBFUV9mNHB5b2pkV1ZVY2dZZzNvWHNYaFh2VU5fZU52VVI3LUZ6RW1OSlVfbGQ1ZC1pd3ItTjJ4ejZSTG5rOWxEU3gxREotRTlFemlBbUE0T2xZc1liNURma3BLMTU4aEtHLXhEZW1MSjlwZlJOS2g1TERPVFZEekQwbkNjRFdMSXV3SnhmcDQ?oc=5",
+          "publisher": "correio24horas.com.br",
+          "published": "2026-01-28T09:00:00",
+          "why_it_matters": "Especialistas comparam a segurança de bancos digitais como Nubank, C6 e BTG, ajudando consumidores a escolher opções confiáveis."
+        },
+        {
+          "title": "A startup que injeta AI no ‘contas a receber’ dos hospitais - Brazil Journal",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ3F1RjJJM2hqUkR5TEZDSFlFeTZndVVMU1VfT3NvY1hTLUt3VHpldUlfVVpHWDNWeWdJNU5Nc1Z6NFlLS2tGT2djTlAybmRaOHNUNFlfS1VNc1hBLWpOQV9uSUUtb1dnVDhUR2ZZZGNDRGdjMmRqQTRISy1aYUFCMFJ3Qlg1UVJfaDVqQQ?oc=5",
+          "publisher": "Brazil Journal",
+          "published": "2026-01-28T15:00:12",
+          "why_it_matters": "Uma startup usa IA para otimizar contas a receber em hospitais, demonstrando aplicações práticas da tecnologia no setor de saúde."
+        },
+        {
+          "title": "Após boatos de crise, Nubank faz anúncio que pega 127 milhões de clientes de surpresa no Brasil - ndmais.com.br",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX3JVV2xCMDZod2J0SEViZ0tCM0dVUW9wTGVyU0lBNkxDRlhMV1dYTkFkaXczeDhTRFp0MWdScDN2TGttaTFRM1MyQ1dPal9JUkxqZF9DalZjNTdiLW9uTjEwTHVBdE1Eb2Z1WW05bVZyNDBvSTJyYVc2cmo1QTdhY2VBNFlMalhXTjV3Y0ZrTXcza1U?oc=5",
+          "publisher": "ndmais.com.br",
+          "published": "2026-01-27T12:21:57",
+          "why_it_matters": "O Nubank surpreende clientes com anúncio após rumores de crise, reforçando confiança em sua base de 127 milhões de usuários."
+        }
+      ]
+    },
+    {
+      "name": "Google e Ferramentas de IA",
+      "rationale": "Atualizações do Google destacam integração de IA em navegadores e buscas, impactando o dia a dia dos usuários.",
+      "items": [
+        {
+          "title": "Google lança “novo Chrome” com Gemini que navega na Web sozinho - TecMundo",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmNmdzFwZWlESkVRWVVfS3hnaml6MDMxUHFkYkFtZFlLUGowMXNycnkxc1Fva0hTSWpKUlA2TU1UQ2FJY3lnSVRBb3NYLTVFUU5oc2FrQnZHd3F5S0NSRzNRSU9nbGZTQm1BbGc5NlhFMjF4OEtsRlFvYXQ1OUIyVGZkb0xfaFdwT0hEUFBCbFFxVmdORlNDMnhqSXFkSEZyX1JsS0ZwVnZxZUgx?oc=5",
+          "publisher": "TecMundo",
+          "published": "2026-01-28T19:55:00",
+          "why_it_matters": "O Google lançou versão do Chrome com Gemini que navega autonomamente na web, facilitando tarefas complexas para usuários comuns."
+        },
+        {
+          "title": "Faz sentido ver a inteligência artificial como algo divino? Cientistas dizem que sim; entenda - O Globo",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUFRzYjloUG9URVo0aEVMd3Z3cU0zUnRLU1pkbjd6aHhEaWl0YVNKTGxVd2NvTXlrYnVmZXJ3TXBNVldiU1VKdkE2MTYtQ2xJeFRESzRNVXpsemkxa0NSamxlMWVuVnluLUR3RzZYTkVLM1RMbjR3VlBURzdyMjlfMmp6MmJTVGx4N1gyV1RQNTdyUC0zREJ3SFdlTVIzUXYxamUwU2RSYlJzRkxoTFBBcG8yd2U5VHNvQmI0SnMzell2Z3pmRFR2N2tVZmpQNm5OVXZDU0NFbHh4cEpJZ1lrUXRCc9IB8gFBVV95cUxPU0F2b3Bqa2ttUTBsbm9GWGFILVFOdUplMWYzS1oyVVhXVm8xQVdUM3ZPVzNaYm5fazRhb0JXOGFFQV9IYmZIQUNQcWlaWXktdV9CQWRxZWd1QTNjTG9uUWlqYTRnSUFnMWVYd2JsWXBZM014Zno2eDRsLXRZRHFsTXljbUpDcmx2cThhX3NNWnA1NThRbzVZTm5WdVpqNWRQa3FWZV9oaTZNZjdKMmloN3BmV3h3djlqSnFIbEQ4dE01eVlfVkNRUk9Ha3pxMlRVbnY0X0s4ZTg1UTRPY1VXZzZDV0ZsNjVjVDRsLVJKekNFQQ?oc=5",
+          "publisher": "O Globo",
+          "published": "2026-01-28T06:30:55",
+          "why_it_matters": "Cientistas discutem se a IA pode ser vista como divina devido à sua capacidade preditiva, questionando perspectivas filosóficas."
+        },
+        {
+          "title": "Preços de memória RAM começam a estabilizar após meses de alta; veja o histórico - TudoCelular.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTBPNElwdE9ESDNLUDN6M3FLdTJKdHc3Qjgxbkc2b0VFMWVWcnF5d0tWMkNJTTJsRzFMX1kwODJhY3hSOVRWWFRYckFxYUsyTHlZZm9QV1dtU2lVQ3NDR05YMzdRZS1oMEpId1k5bWtnM0haRlRwb0dqY1NtZDd6c0Z1cDRxbFJaTm02TG1SR2ptSUdwZC1oeUFDOUdEbG9Q?oc=5",
+          "publisher": "TudoCelular.com",
+          "published": "2026-01-27T20:58:40",
+          "why_it_matters": "Preços de RAM estabilizam após aumentos, beneficiando montagem de PCs e sinalizando equilíbrio no mercado de hardware."
+        },
+        {
+          "title": "Juíza determina que advogado corrija erros de petição feita por IA - Consultor Jurídico",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2h5TFVJUElKZkFzOUxpcWhTeDU1YWVJRVF6SldPNjYtQU9QYld6WXVPcnBxSHItRzQ2LTJoZTJwTUROZ1NNSTdlMFRMdmVtNExLWE9nVGcwVnEwYVhRSFpONEhrX3pKV21YQkRNOXNGVHpoUkRDSWtwRU5kbWFwVE1uMzdFOElFcWUyWkJnaFEzV2pVQjd2NEFKMjVIWUwzaktERnlIV2hqTkhYMWU2Q2tDRjc0MEhIN0NUeEY1LU1QZkxj?oc=5",
+          "publisher": "Consultor Jurídico",
+          "published": "2026-01-27T17:31:00",
+          "why_it_matters": "Uma juíza exigiu correção de petição gerada por IA com erros, destacando limitações da tecnologia em contextos jurídicos."
+        },
+        {
+          "title": "Apple Creator Studio é lançado; preços partem de R$15 mensais no Brasil - MacMagazine",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0gwRkVLNzdlR1djb244aklENTY2aUhLUWYwNWE2eVV2MUEwLVM4eU9pSHI5Rm1IdTZ6b3VUdW9LR2p5UTZFMlhqT3QtVmZuc1BNUEM5YjFLTUJXd0FvTFl3REZqSGlYVVRxNWFFWWpjRFpkVF9Qc0l0S1ZnRDMzVlZMemZKc3prNXRkSkgtQ3pYZm5iNGcyQUF2QnlCWTN5X0UtWm9ka1lEd1AwV0tYd1djQQ?oc=5",
+          "publisher": "MacMagazine",
+          "published": "2026-01-28T14:18:45",
+          "why_it_matters": "O Apple Creator Studio chega ao Brasil com planos a partir de R$15, oferecendo ferramentas para criadores de conteúdo."
+        }
+      ]
+    },
+    {
+      "name": "Gaming e Hardware",
+      "rationale": "Desempenho de consoles e componentes reflete desafios no setor de games e hardware.",
+      "items": [
+        {
+          "title": "Resultados financeiros revelam: Xbox continua a ser o “patinho feio” da Microsoft - Eurogamer.pt",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObTFmT2ZTdDcwaHdHc05JOWgtb1FmRmRhbExjMl82Z1FoNmV0QUcySHNieUs4cXhqdldwakJ5WHkzUTg5RG04b0ludGpmSWZscjRUazVvX0FFa0lvclIzeW9aTVNuVElOZTFlUDZERWR2aTB6TlVTR2lmMTJReDB6ak1UNHNnVE43elVkZy15YmtDd1V6UjRtRmZHUHhKaDZxUktTd05B?oc=5",
+          "publisher": "Eurogamer.pt",
+          "published": "2026-01-28T23:59:41",
+          "why_it_matters": "Resultados da Microsoft mostram o Xbox como divisão menos lucrativa, em meio a estratégias de crescimento em nuvem e IA."
+        },
+        {
+          "title": "PS5 recebe atualização do software de sistema 26.01-12.60.00 - PSX Brasil",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVjRFZ1JSRkt3X25DT09GcFNzUDBJRWN0Q3JKWG9TNUhsREtMbVRvNXM4dkxLa3U2djRJMkprNENYNVBnZGNSNkdyRFJfWFk2WDZwdUNVY1FXZXBoMHJCck5uN3VTUHZYc2RCcnl4OUVqc216RFdsUVdUbXlnekhYanRMOGFmV0JXc014aFR4NA?oc=5",
+          "publisher": "PSX Brasil",
+          "published": "2026-01-28T10:45:11",
+          "why_it_matters": "O PS5 ganhou atualização de sistema, melhorando estabilidade e possivelmente adicionando novos recursos para jogadores."
+        },
+        {
+          "title": "Sony incentiva usuários do PS4 a migrarem para o PS5 - GameVicio",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUXN2VThfeE5WZWQycFJuZU1TNDVJQjdKRUNzOGs5ZmZpZE9HQ215eExQQ0VTWGJnYUlwWEJYWFp5UUNoZHBUcks2N3BYUXpiNm5Ib1dlV2loc1U3d01tXzhhVWRLUnljZjh3aC1PeHFuMlo4VVhpSEFvNG5Zd1dVaTQ2MmwyWUMwMDZycdIBkgFBVV95cUxQU1lfZG10TWVtOWowZk1CM2RfTnEzcGxwb1BjNE85d2FwRE9BVlVjdGVHaHhWaGxKSnpxUzFFNURPelNiaGZiUEh5NWhRY1Nwb25oRWZWX3VNQ1BjSS0tZkh6WC00bkNGeFJxWk01eHVKZzdoT1lFZ2dXN09ENm40NXZlZkRWbko1SDdHblZOTVVPZw?oc=5",
+          "publisher": "GameVicio",
+          "published": "2026-01-28T11:45:15",
+          "why_it_matters": "A Sony incentiva migração do PS4 para PS5, promovendo upgrade para acessar novos jogos e melhorias de performance."
+        },
+        {
+          "title": "Zotac alerta que crise no mercado de GPUs põe em risco a sobrevivência das fabricantes - GameVicio - GameVicio",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeUZra3lTS0EyVmJMMmJQeHJSSkhIU0Nsd043Wmo4OGd3YVhDYUJKY09sSk5CcE43aTFjZjJiY3VJR0ZlenE0X05vRy00eVVHM2M0cm1mN3RSdVlBaHJoZ2E1MXlHOTVPbDl2Njc4WVVsY3ZfZHF0bHlieEpzY3VDR1VtSUZFN2s2MUxZRFRvOEszcWhZ0gGaAUFVX3lxTE43Q09lX0Ywc01uWm1FelAtSUV3czl3LUlhZ2VmLUUxU09QSVMtSDJEb1NoNERsT0lGdk51bElXWnhxQlhReU9Vd0NGcmJrU3c3X1hBV01GTjBUUkQyX3jPT0IxQ1NSVnN0UWpjVDlsRU1yMFROWjYtdWozODBPVGFuNkxDQzlxdmZ3by1RRl9ZN2xnZGEtREtQeGc?oc=5",
+          "publisher": "GameVicio",
+          "published": "2026-01-27T23:22:29",
+          "why_it_matters": "A Zotac avisa sobre crise em GPUs, que ameaça a viabilidade de fabricantes menores no mercado de hardware para games."
+        },
+        {
+          "title": "Xbox continua a ser o “patinho feio” da Microsoft",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObTFmT2ZTdDcwaHdHc05JOWgtb1FmRmRhbExjMl82Z1FoNmV0QUcySHNieUs4cXhqdldwakJ5WHkzUTg5RG04b0ludGpmSWZscjRUazVvX0FFa0lvclIzeW9aTVNuVElOZTFlUDZERWR2aTB6TlVTR2lmMTJReDB6ak1UNHNnVE43elVkZy15YmtDd1V6UjRtRmZHUHhKaDZxUktTd05B?oc=5",
+          "publisher": "Eurogamer.pt",
+          "published": "2026-01-28T23:59:41",
+          "why_it_matters": "Financeiramente, o Xbox fica atrás de outras divisões da Microsoft, apesar de esforços em serviços como Game Pass."
+        }
+      ]
+    }
+  ]
+}

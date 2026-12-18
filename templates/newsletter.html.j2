@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{{ title }}</title>
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --card:#ffffff;
+      --text:#0f172a;
+      --muted:#475569;
+      --border:#e2e8f0;
+      --link:#2563eb;
+      --accent:#0ea5e9;
+      --codebg:#0b1220;
+      --codefg:#e5e7eb;
+    }
+
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      line-height:1.55;
+    }
+
+    .wrap{
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 16px;
+    }
+
+    .topbar{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      margin-bottom:14px;
+    }
+
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      font-size:12px;
+      color:var(--muted);
+      background:rgba(14,165,233,.10);
+      border:1px solid rgba(14,165,233,.25);
+      padding:6px 10px;
+      border-radius:999px;
+      white-space:nowrap;
+    }
+
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:22px;
+      box-shadow: 0 8px 24px rgba(15,23,42,0.06);
+    }
+
+    .header h1{
+      margin:0 0 6px 0;
+      font-size:24px;
+      letter-spacing:-0.02em;
+    }
+    .meta{
+      color:var(--muted);
+      font-size:14px;
+      margin:0;
+    }
+
+    /* Conteúdo vindo do Markdown */
+    .content{
+      margin-top:18px;
+    }
+
+    /* evita “título duplicado” quando o markdown já vem com H1 no topo */
+    .content > h1:first-child,
+    .content > h2:first-child{
+      margin-top:0;
+    }
+
+    a{ color:var(--link); text-decoration:none; }
+    a:hover{ text-decoration:underline; }
+
+    p{ margin: 10px 0; }
+
+    ul,ol{ margin: 10px 0 10px 22px; padding:0; }
+    li{ margin: 6px 0; }
+
+    hr{
+      border:none;
+      border-top:1px solid var(--border);
+      margin: 18px 0;
+    }
+
+    /* Seções bem claras */
+    .content h2{
+      margin: 20px 0 10px 0;
+      font-size:16px;
+      color:var(--text);
+      padding: 10px 12px;
+      border:1px solid var(--border);
+      border-left:4px solid var(--accent);
+      border-radius:12px;
+      background: rgba(14,165,233,0.06);
+    }
+
+    .content h3{
+      margin: 14px 0 6px 0;
+      font-size:15px;
+      color:var(--text);
+    }
+
+    /* bloco “copiável” (se você colocar o post do LinkedIn dentro de ``` ``` no markdown) */
+    pre{
+      background:var(--codebg);
+      color:var(--codefg);
+      padding:14px 14px;
+      border-radius:12px;
+      overflow:auto;
+      border:1px solid rgba(148,163,184,0.25);
+      white-space: pre-wrap;
+      word-wrap: break-word;
+    }
+    pre code{
+      color:var(--codefg);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;
+      font-size:13px;
+      line-height:1.5;
+    }
+
+    blockquote{
+      margin: 12px 0;
+      padding: 12px 14px;
+      border-left:4px solid var(--accent);
+      background: rgba(14,165,233,0.08);
+      border-radius:12px;
+      color: var(--text);
+    }
+
+    /* Mobile */
+    @media (max-width: 640px){
+      .card{ padding:16px; border-radius:14px; }
+      .header h1{ font-size:20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="badge">Preview interno • copy/paste pro LinkedIn</div>
+      <div class="badge">{{ meta }}</div>
+    </div>
+
+    <div class="card">
+      <div class="header">
+        <h1>{{ title }}</h1>
+        <p class="meta">Dica: se o “Post para LinkedIn” estiver dentro de <b>``` ```</b>, ele aparece como uma caixa escura fácil de copiar.</p>
+      </div>
+
+      <div class="content">
+        {{ body|safe }}
+      </div>
+    </div>
+  </div>
+</body>
+</html>

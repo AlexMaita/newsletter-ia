@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Background & Surfaces */
+      --bg-primary: #0a0a0b;
+      --bg-secondary: #111113;
+      --bg-card: #18181b;
+      --bg-card-hover: #1f1f23;
+      
+      /* Text Colors */
+      --text-primary: #fafafa;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+      
+      /* Accent - Orange */
+      --accent: #f97316;
+      --accent-light: #fb923c;
+      --accent-dark: #ea580c;
+      --accent-glow: rgba(249, 115, 22, 0.15);
+      --accent-border: rgba(249, 115, 22, 0.3);
+      
+      /* Borders */
+      --border-subtle: rgba(255, 255, 255, 0.06);
+      --border-default: rgba(255, 255, 255, 0.1);
+      --border-hover: rgba(255, 255, 255, 0.15);
+      
+      /* Effects */
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+      --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+      --shadow-glow: 0 0 40px rgba(249, 115, 22, 0.15);
+      
+      /* Radius */
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 24px;
+      --radius-full: 9999px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Background Pattern */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(249, 115, 22, 0.12), transparent),
+        radial-gradient(circle at 20% 80%, rgba(249, 115, 22, 0.05), transparent 40%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 32px 24px 64px;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-glow);
+      border: 1px solid var(--accent-border);
+      padding: 8px 16px;
+      border-radius: var(--radius-full);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--accent-light);
+      margin-bottom: 24px;
+    }
+
+    .header-badge svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .header h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+
+    .header h1 span {
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .header-meta {
+      color: var(--text-muted);
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .header-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .header-meta-item svg {
+      width: 14px;
+      height: 14px;
+      opacity: 0.7;
+    }
+
+    /* Tabs Navigation */
+    .tabs-wrapper {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 8px;
+      margin-bottom: 32px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      padding: 4px;
+    }
+
+    .tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab {
+      flex-shrink: 0;
+      padding: 12px 20px;
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: transparent;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    .tab:hover {
+      color: var(--text-primary);
+      background: var(--bg-card);
+    }
+
+    .tab.active {
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+      color: white;
+      border-color: transparent;
+      box-shadow: var(--shadow-glow), var(--shadow-sm);
+    }
+
+    /* Topic Sections */
+    .topic {
+      display: none;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .topic.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .topic-header {
+      margin-bottom: 24px;
+    }
+
+    .topic-title {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .topic-title::before {
+      content: '';
+      width: 4px;
+      height: 28px;
+      background: linear-gradient(180deg, var(--accent) 0%, var(--accent-dark) 100%);
+      border-radius: 2px;
+    }
+
+    .topic-rationale {
+      color: var(--text-secondary);
+      font-size: 15px;
+      line-height: 1.7;
+      padding-left: 16px;
+      border-left: 2px solid var(--border-subtle);
+      margin-left: 6px;
+    }
+
+    /* News Items */
+    .items-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .item::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 3px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--accent) 0%, transparent 100%);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .item:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-hover);
+      transform: translateX(4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .item:hover::before {
+      opacity: 1;
+    }
+
+    .item-number {
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      font-size: 48px;
+      font-weight: 800;
+      color: var(--border-subtle);
+      line-height: 1;
+      user-select: none;
+    }
+
+    .item-link {
+      display: block;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+      text-decoration: none;
+      line-height: 1.4;
+      margin-bottom: 12px;
+      padding-right: 60px;
+      transition: color 0.2s ease;
+    }
+
+    .item-link:hover {
+      color: var(--accent-light);
+    }
+
+    .item-link::after {
+      content: ' →';
+      color: var(--accent);
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .item:hover .item-link::after {
+      opacity: 1;
+    }
+
+    .item-meta {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      padding: 6px 12px;
+      border-radius: var(--radius-full);
+    }
+
+    .pill.publisher {
+      color: var(--accent-light);
+      background: var(--accent-glow);
+      border-color: var(--accent-border);
+    }
+
+    .pill svg {
+      width: 12px;
+      height: 12px;
+      opacity: 0.7;
+    }
+
+    .item-why {
+      color: var(--text-secondary);
+      font-size: 14px;
+      line-height: 1.7;
+      padding: 16px;
+      background: var(--bg-secondary);
+      border-radius: var(--radius-md);
+      border-left: 3px solid var(--accent);
+      margin-top: 8px;
+    }
+
+    .item-why strong {
+      color: var(--accent-light);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border-subtle);
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-secondary);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .footer-brand svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--accent);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        padding: 24px 16px 48px;
+      }
+
+      .header {
+        margin-bottom: 32px;
+      }
+
+      .tabs-wrapper {
+        margin: 0 -16px 24px;
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+      }
+
+      .tabs {
+        padding: 4px 12px;
+      }
+
+      .item {
+        padding: 20px;
+      }
+
+      .item-number {
+        font-size: 36px;
+        top: 12px;
+        right: 16px;
+      }
+
+      .item-link {
+        font-size: 16px;
+        padding-right: 40px;
+      }
+
+      .topic-title {
+        font-size: 20px;
+      }
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--bg-secondary);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--border-default);
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--border-hover);
+    }
+
+    /* Selection */
+    ::selection {
+      background: var(--accent);
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-badge">
+        <svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        Newsletter Inteligente
+      </div>
+      <h1>{{ title }} <span>Insights</span></h1>
+      <div class="header-meta">
+        <span class="header-meta-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          {{ date }}
+        </span>
+        <span class="header-meta-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          Clique em um tópico para ver as notícias
+        </span>
+      </div>
+    </header>
+
+    <!-- Tabs Navigation -->
+    <div class="tabs-wrapper">
+      <div class="tabs" id="tabs">
+        {% for t in topics %}
+          <div class="tab" data-idx="{{ loop.index0 }}">{{ t.get("name", "Tópico") }}</div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <!-- Topic Sections -->
+    {% for t in topics %}
+      <section class="topic" id="topic-{{ loop.index0 }}">
+        <div class="topic-header">
+          <h2 class="topic-title">{{ t.get("name", "Tópico") }}</h2>
+          {% if t.get("rationale") %}
+            <p class="topic-rationale">{{ t.get("rationale") }}</p>
+          {% endif %}
+        </div>
+
+        <div class="items-grid">
+          {% for it in t.get("items", []) %}
+            <article class="item">
+              <span class="item-number">{{ loop.index }}</span>
+              <a class="item-link" href="{{ it.get('url', '') }}" target="_blank" rel="noopener noreferrer">
+                {{ it.get('title', '(sem título)') }}
+              </a>
+
+              <div class="item-meta">
+                {% if it.get("publisher") %}
+                  <span class="pill publisher">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                    {{ it.get("publisher") }}
+                  </span>
+                {% endif %}
+                {% if it.get("published") %}
+                  <span class="pill">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    {{ it.get("published") }}
+                  </span>
+                {% endif %}
+              </div>
+
+              {% if it.get("why_it_matters") %}
+                <div class="item-why">
+                  <strong>Por que importa:</strong> {{ it.get("why_it_matters") }}
+                </div>
+              {% endif %}
+            </article>
+          {% endfor %}
+        </div>
+      </section>
+    {% endfor %}
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-brand">
+        <svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        Newsletter AI-Powered
+      </div>
+      <p>Curadoria inteligente de notícias para você criar conteúdo relevante</p>
+    </footer>
+  </div>
+
+  <script>
+    (function() {
+      const tabs = Array.from(document.querySelectorAll('.tab'));
+      const topics = Array.from(document.querySelectorAll('.topic'));
+
+      function activate(idx) {
+        tabs.forEach((t, i) => t.classList.toggle('active', i === idx));
+        topics.forEach((s, i) => s.classList.toggle('active', i === idx));
+      }
+
+      tabs.forEach(t => t.addEventListener('click', () => activate(parseInt(t.dataset.idx, 10))));
+      
+      if (tabs.length) activate(0);
+    })();
+  </script>
+</body>
+</html>
